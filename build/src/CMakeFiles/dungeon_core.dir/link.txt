@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdungeon_core.a CMakeFiles/dungeon_core.dir/NPC.cpp.o CMakeFiles/dungeon_core.dir/NPCFactory.cpp.o CMakeFiles/dungeon_core.dir/Observer.cpp.o CMakeFiles/dungeon_core.dir/Subject.cpp.o CMakeFiles/dungeon_core.dir/BattleVisitor.cpp.o CMakeFiles/dungeon_core.dir/Editor.cpp.o
+/usr/bin/ranlib libdungeon_core.a
